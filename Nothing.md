@@ -2,13 +2,10 @@
 
 Okay, i let you guess. What will you find here:
 
-    a. Nothing
-
-    b. Harry Potter
-
-    c. yourself
-
-    d. I don't know i'm just a little bird fooling around
+- [ ] Nothing
+- [ ] Harry Potter
+- [ ] Yourself
+- [ ] I don't know, i'm just a little bird fooling around
        and got stuck on this side
        and don't know what to do, please help me
 
