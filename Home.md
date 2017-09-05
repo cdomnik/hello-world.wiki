@@ -4,7 +4,7 @@
 
 ## Content
 On this wiki you will find all the information you never wanted to have. Have fun reading completely nothing. To underline my intention i will just say it an other time, you will find nothing here. **But a lot of it.** Let me show you the structure of the following pages.
-* Nothing
+* [Nothing](https://github.com/cdomnik/hello-world/wiki/Nothing)
 * More nothing
 * Wait, oh nothing
 * actual information
