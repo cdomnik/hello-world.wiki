@@ -8,7 +8,9 @@ Okay, i let you guess. What will you find here:
 
     c. yourself
 
-    d. I don't know i'm just a little bird fooling around and stick on this side and don't know what to do, please help me
+    d. I don't know i'm just a little bird fooling around
+       and got stuck on this side
+       and don't know what to do, please help me
 
 *the right answer is at the end of this side*
 
