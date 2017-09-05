@@ -9,6 +9,6 @@
 * [actual information](https://github.com/cdomnik/hello-world/wiki/Information)
 * [aaaaand more nothing](https://github.com/cdomnik/hello-world/wiki/aaaaand-more-nothing)
 
-
+---------------------------------------------------------------------------------------------------
 ### Repo
 * [source code](https://github.com/cdomnik/hello-world)
