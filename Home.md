@@ -7,7 +7,7 @@ On this wiki you will find all the information you never wanted to have. Have fu
 * [Nothing](https://github.com/cdomnik/hello-world/wiki/Nothing)
 * [More nothing](https://github.com/cdomnik/hello-world/wiki/More-Nothing)
 * [Wait, oh nothing](https://github.com/cdomnik/hello-world/wiki/Wait,-oh-nothing)
-* actual information
+* [actual information](https://github.com/cdomnik/hello-world/wiki/Information)
 * aaaaand more nothing
 
 ## Your advantages
