@@ -13,280 +13,290 @@ Okay, i let you guess. What will you find here:
 
 N
 
-E
+e
 
-V
+v
 
-E
+e
 
-R
-
-G
-
-O
-
-N
-
-N
-
-A
+r
 
 G
 
-I
+o
 
-V
+n
 
-E
+n
+
+a
+
+G
+
+i
+
+v
+
+e
 
 Y
 
-O
+o
+
+u
 
 U
 
-U
-
-P
+p
 
 ,
 
 N
 
-E
+e
 
-V
+v
 
-E
+e
 
-R
+r
 
 G
 
-O
+o
 
-N
+n
 
-N
+n
 
-A
+a
 
 L
 
-E
+e
 
-T
-
-Y
-
-O
-
-U
-
-D
-
-O
-
-W
-
-N
-
-N
-
-E
-
-V
-
-E
-
-R
-
-G
-
-O
-
-N
-
-N
-
-A
-
-R
-
-U
-
-N
-
-A
-
-R
-
-O
-
-U
-
-N
-
-D
-
-A
-
-N
-
-D
-
-D
-
-E
-
-S
-
-R
-
-T
+t
 
 Y
 
-O
+o
 
-U
+u
+
+D
+
+o
+
+w
+
+n
+
+,
 
 N
 
-E
+e
 
-V
+v
 
-E
+e
 
-R
+r
 
 G
 
-O
+o
 
-N
+n
 
-N
+n
+
+a
+
+R
+
+u
+
+n
 
 A
+
+r
+
+o
+
+u
+
+n
+
+d
+
+A
+
+n
+
+d
+
+D
+
+e
+
+s
+
+e
+
+r
+
+t
+
+Y
+
+o
+
+u
+
+,
+
+N
+
+e
+
+v
+
+e
+
+r
+
+G
+
+o
+
+n
+
+n
+
+a
 
 M
 
-A
+a
 
-K
+k
 
-E
+e
 
 Y
 
-O
+o
 
-U
+u
 
 C
 
-R
+r
 
-Y
+y
 
 ,
 
 N
 
-E
+e
 
-V
+v
 
-E
+e
 
-R
+r
 
 G
 
-O
+o
 
-N
+n
 
-N
+n
 
-A
+a
 
 S
 
-A
+a
 
-Y
+y
 
 G
 
-O
+o
 
-O
+o
 
-D
+d
 
 B
 
-Y
+y
 
-E
+e
+
+,
 
 N
 
-E
+e
 
-V
+v
 
-E
+e
 
-R
+r
 
 G
 
-O
+o
 
-N
+n
 
-N
+n
 
-A
+a
 
 T
 
-E
+e
 
-L
+l
 
-L
-
-A
-
-L
-
-I
-
-E
+l
 
 A
 
-N
+L
 
-D
+i
+
+e
+
+A
+
+n
+
+d
 
 H
 
-U
+u
 
-R
+r
 
-T
+t
 
 Y
 
-O
+o
 
-U
+u
+
+!
 
 Right Answer: *what ever you want*
